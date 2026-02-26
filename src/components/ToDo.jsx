@@ -1,10 +1,10 @@
 import React from "react";
 
-const ToDo = ({ id, title, completed }) => {
+const ToDo = ({ id, title, completed, editToDo }) => {
   return (
     <>
-      <div>
-        <input type="checkbox" checked={completed} />
+      <div onClick={() => editToDo({ id })}>
+        <input type="checkbox" onChange={() => {}} checked={completed} />
         <span>{title}</span>
       </div>
     </>
